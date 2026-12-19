@@ -127,6 +127,7 @@ If a future TikTok release changes its binary layout, the fixed BoringSSL byte p
 - Patches are tied to the app version they were derived from; updates routinely invalidate the BoringSSL pattern.
 - Only certificate pinning is addressed. Jailbreak detection, integrity checks and other protections are untouched.
 - The injected dylib ships as a prebuilt blob, so its behaviour cannot be audited from source in this repository.
+- Can be sideloaded however; through E-Sign or with LiveContainer
 
 ## Disclaimer
 
@@ -138,4 +139,4 @@ The author accepts no responsibility for misuse or for any damage arising from t
 
 ## License
 
-No license file is currently included in this repository, which means the default all-rights-reserved position applies. If you intend others to reuse the code, add a `LICENSE` file.
+No license
